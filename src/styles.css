@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/bricolage-grotesque';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+
+  /* Deep red ground. The token names stay for compatibility; the values use the retro palette. */
+  --color-blue: #c60707;
+  --color-blue-deep: #900505;
+  --color-blue-ink: #5c0404;
+  --color-blueprint: #ce0808;
+  --color-lime: #f9b64a;
+  --color-lime-deep: #ef4c39;
+  --color-sky: #ffe6c4;
+  --color-paper: #f4f1e7;
+  --color-ink: #0e1630;
+  --color-cream: #efe6ce;
+  --color-leaf: #139a65;
+  --color-pink: #f8568d;
+  --color-red: #ef4c39;
+  --color-red-ink: #c73522;
+  --color-purple: #5528c2;
+  --color-green: #139a65;
+  --color-cyan: #008fdc;
+
+  --animate-marquee: marquee 28s linear infinite;
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-blue);
+    color-scheme: light;
+    overscroll-behavior-y: none;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-blue);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    letter-spacing: -0.008em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+  button,
+  input,
+  textarea {
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-lime);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+  img {
+    user-select: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Chunky display type for headlines, names and skill titles. */
+@utility font-display {
+  font-family: var(--font-display);
+  font-variation-settings: 'opsz' 96, 'wdth' 100;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+}
+
+@utility text-pretty {
+  text-wrap: pretty;
+}
+
+/* Big numbers 01-04 on the skill cards. */
+@utility pixel-num {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+  color: var(--color-paper);
+  text-shadow: 0.06em 0.06em 0 var(--color-lime);
+}
+
+/* Dark number on the amber card. */
+@utility pixel-num-dark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+  text-shadow: 0.06em 0.06em 0 var(--color-pink);
+}
+
+/* Blue cutting-mat grid behind the resume mockup. */
+@utility blueprint {
+  background-color: var(--color-blueprint);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size:
+    40px 40px,
+    40px 40px,
+    200px 200px,
+    200px 200px;
+}
+
+/* Paper card on the board: warm paper, dark ink, hard drop shadow. */
+@utility paper-card {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  border-radius: 6px;
+  box-shadow: 8px 8px 0 rgba(92, 4, 4, 0.45);
+}
+
+/* Lined notebook paper for the contact card. */
+@utility lined-paper {
+  background-color: var(--color-paper);
+  background-image: repeating-linear-gradient(transparent 0 31px, rgba(14, 22, 48, 0.12) 31px 32px);
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  header, footer, .animate-marquee { display: none !important; }
+  section { break-inside: avoid; }
+}
