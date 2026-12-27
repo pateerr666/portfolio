@@ -17,7 +17,12 @@ function stripSitesIgnoreFile(): Plugin {
   }
 }
 
+const isGitHubPages = process.env.GITHUB_PAGES === '1'
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), cloudflare(), stripSitesIgnoreFile()],
+  base: isGitHubPages ? './' : '/',
+  plugins: isGitHubPages
+    ? [react(), tailwindcss(), stripSitesIgnoreFile()]
+    : [react(), tailwindcss(), cloudflare(), stripSitesIgnoreFile()],
   server: { port: 5173, strictPort: false },
 })

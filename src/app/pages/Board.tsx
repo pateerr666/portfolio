@@ -68,7 +68,7 @@ function Poster() {
             <p className="font-display text-[98px] leading-none text-lime">pateer*</p>
             <p className="mt-4 text-[22px] text-sky">Creative portfolio 2026 — Indonesia</p>
           </div>
-          <img src="/images/avatars/04.png" alt="" className="w-[190px] -rotate-3 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+          <img src="images/avatars/04.png" alt="" className="w-[190px] -rotate-3 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
         </div>
       </div>
     </div>
@@ -106,14 +106,14 @@ function Resume() {
       </div>
 
       {/* Avatar ornaments: mixed sizes in the free corners and gaps */}
-      <img src="/images/avatars/01.png" alt="" className="pointer-events-none absolute left-[22px] top-[88px] w-[150px] -rotate-[8deg] drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/04.png" alt="" className="pointer-events-none absolute left-[884px] top-[60px] w-[136px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/02.png" alt="" className="pointer-events-none absolute left-[855px] top-[640px] w-[200px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/05.png" alt="" className="pointer-events-none absolute left-[470px] top-[750px] w-[140px] rotate-[5deg] drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/03.png" alt="" className="pointer-events-none absolute left-[935px] top-[1060px] w-[120px] -rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/06.png" alt="" className="pointer-events-none absolute left-[560px] top-[1150px] w-[130px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/07.png" alt="" className="pointer-events-none absolute left-[865px] top-[1250px] w-[200px] -rotate-3 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
-      <img src="/images/avatars/08.png" alt="" className="pointer-events-none absolute left-[940px] top-[1760px] w-[120px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/01.png" alt="" className="pointer-events-none absolute left-[22px] top-[88px] w-[150px] -rotate-[8deg] drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/04.png" alt="" className="pointer-events-none absolute left-[884px] top-[60px] w-[136px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/02.png" alt="" className="pointer-events-none absolute left-[855px] top-[640px] w-[200px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/05.png" alt="" className="pointer-events-none absolute left-[470px] top-[750px] w-[140px] rotate-[5deg] drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/03.png" alt="" className="pointer-events-none absolute left-[935px] top-[1060px] w-[120px] -rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/06.png" alt="" className="pointer-events-none absolute left-[560px] top-[1150px] w-[130px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/07.png" alt="" className="pointer-events-none absolute left-[865px] top-[1250px] w-[200px] -rotate-3 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
+      <img src="images/avatars/08.png" alt="" className="pointer-events-none absolute left-[940px] top-[1760px] w-[120px] rotate-6 drop-shadow-[6px_6px_0_rgba(92,4,4,0.45)]" />
 
       {/* QR card */}
       <div className="paper-card absolute left-[90px] top-[850px] w-[300px] rotate-2 px-5 pb-5 pt-6 text-center">

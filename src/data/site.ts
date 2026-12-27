@@ -23,18 +23,18 @@ export const site = {
   // QR code target: portfolio folder on Google Drive.
   workUrl: 'https://drive.google.com/drive/folders/1xdL8eWEf61cOzcr8S1PN7McM-Gr4SUlZ?usp=sharing',
   // ID card photo. When empty, the site shows the illustrated character instead.
-  photo: '/images/fathir-photo.jpg',
+  photo: 'images/fathir-photo.jpg',
 }
 
 export const software = [
-  { name: 'CapCut', logo: '/images/software/capcut.png', color: '#0E1630' },
-  { name: 'Canva', logo: '/images/software/canva.png', color: '#008FDC' },
-  { name: 'Affinity', logo: '/images/software/affinity.png', color: '#F8568D' },
-  { name: 'Lightroom', logo: '/images/software/lightroom.png', color: '#1C3E8F' },
-  { name: 'ChatGPT', logo: '/images/software/chatgpt.png', color: '#139A65' },
-  { name: 'Codex', logo: '/images/software/codex.png', color: '#5528C2' },
-  { name: 'Claude', logo: '/images/software/claude.png', color: '#EF4C39' },
-  { name: 'Freebuff', logo: '/images/software/freebuff.png', color: '#F9B64A' },
+  { name: 'CapCut', logo: 'images/software/capcut.png', color: '#0E1630' },
+  { name: 'Canva', logo: 'images/software/canva.png', color: '#008FDC' },
+  { name: 'Affinity', logo: 'images/software/affinity.png', color: '#F8568D' },
+  { name: 'Lightroom', logo: 'images/software/lightroom.png', color: '#1C3E8F' },
+  { name: 'ChatGPT', logo: 'images/software/chatgpt.png', color: '#139A65' },
+  { name: 'Codex', logo: 'images/software/codex.png', color: '#5528C2' },
+  { name: 'Claude', logo: 'images/software/claude.png', color: '#EF4C39' },
+  { name: 'Freebuff', logo: 'images/software/freebuff.png', color: '#F9B64A' },
 ]
 
 export const palette = [
@@ -84,10 +84,10 @@ const en: Copy = {
   headlineSmall: ['Multidisciplinary'],
   headlineBig: 'Creative',
   skills: [
-    { no: '01', variant: 'branding', avatar: '/images/avatars/05.png', title: 'Branding', desc: 'Build a strong visual identity that reflects your values and personality.' },
-    { no: '02', variant: 'social', avatar: '/images/avatars/06.png', title: 'Social Media', desc: 'Grow an audience with one clear voice and content people want to share.' },
-    { no: '03', variant: 'content', avatar: '/images/avatars/03.png', title: 'Creative Content', desc: 'Photos, videos and stories that capture attention and make your message relatable.' },
-    { no: '04', variant: 'ai', avatar: '/images/avatars/08.png', title: 'AI Prompt', desc: 'Turn rough ideas into finished work faster with AI tools and sharp prompting.' },
+    { no: '01', variant: 'branding', avatar: 'images/avatars/05.png', title: 'Branding', desc: 'Build a strong visual identity that reflects your values and personality.' },
+    { no: '02', variant: 'social', avatar: 'images/avatars/06.png', title: 'Social Media', desc: 'Grow an audience with one clear voice and content people want to share.' },
+    { no: '03', variant: 'content', avatar: 'images/avatars/03.png', title: 'Creative Content', desc: 'Photos, videos and stories that capture attention and make your message relatable.' },
+    { no: '04', variant: 'ai', avatar: 'images/avatars/08.png', title: 'AI Prompt', desc: 'Turn rough ideas into finished work faster with AI tools and sharp prompting.' },
   ] as Skill[],
   roles: [
     'Multidisciplinary Creative',
@@ -125,10 +125,10 @@ const id: Copy = {
   headlineSmall: ['Multidisciplinary'],
   headlineBig: 'Creative',
   skills: [
-    { no: '01', variant: 'branding', avatar: '/images/avatars/05.png', title: 'Branding', desc: 'Bangun visual identity yang kuat dan mencerminkan nilai serta karakter kamu.' },
-    { no: '02', variant: 'social', avatar: '/images/avatars/06.png', title: 'Social Media', desc: 'Kembangkan audiens dengan satu suara yang jelas dan konten yang menarik untuk dibagikan.' },
-    { no: '03', variant: 'content', avatar: '/images/avatars/03.png', title: 'Creative Content', desc: 'Foto, video, dan cerita yang menarik perhatian dan mudah dipahami audiens.' },
-    { no: '04', variant: 'ai', avatar: '/images/avatars/08.png', title: 'AI Prompt', desc: 'Ubah ide kasar menjadi hasil siap pakai dengan alat AI dan prompt yang tepat.' },
+    { no: '01', variant: 'branding', avatar: 'images/avatars/05.png', title: 'Branding', desc: 'Bangun visual identity yang kuat dan mencerminkan nilai serta karakter kamu.' },
+    { no: '02', variant: 'social', avatar: 'images/avatars/06.png', title: 'Social Media', desc: 'Kembangkan audiens dengan satu suara yang jelas dan konten yang menarik untuk dibagikan.' },
+    { no: '03', variant: 'content', avatar: 'images/avatars/03.png', title: 'Creative Content', desc: 'Foto, video, dan cerita yang menarik perhatian dan mudah dipahami audiens.' },
+    { no: '04', variant: 'ai', avatar: 'images/avatars/08.png', title: 'AI Prompt', desc: 'Ubah ide kasar menjadi hasil siap pakai dengan alat AI dan prompt yang tepat.' },
   ] as Skill[],
   roles: [
     'Multidisciplinary Creative',

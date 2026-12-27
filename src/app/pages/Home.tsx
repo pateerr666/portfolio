@@ -69,7 +69,7 @@ export function Home({ lang, onLangChange }: { lang: Lang; onLangChange: (lang: 
                   </div>
                   <div className="paper-card relative rotate-[0.6deg] px-6 py-7 sm:px-10 sm:py-9">
                     <img
-                      src="/images/avatars/04.png"
+                      src="images/avatars/04.png"
                       alt=""
                       aria-hidden
                       loading="lazy"
@@ -97,7 +97,7 @@ export function Home({ lang, onLangChange }: { lang: Lang; onLangChange: (lang: 
                 <BadgeCard m={m} />
                 <div className="pointer-events-none absolute bottom-4 right-0 hidden xl:block">
                   <img
-                    src="/images/avatars/03.png"
+                    src="images/avatars/03.png"
                     alt=""
                     aria-hidden
                     loading="lazy"
@@ -118,7 +118,7 @@ export function Home({ lang, onLangChange }: { lang: Lang; onLangChange: (lang: 
                 {/* Decorative sticker avatars stay static; moving filtered PNGs on scroll can smear on some mobile GPUs. */}
                 <div className="hidden sm:block">
                   <img
-                    src="/images/avatars/02.png"
+                    src="images/avatars/02.png"
                     alt=""
                     aria-hidden
                     loading="lazy"
@@ -483,7 +483,7 @@ function ContactCard({ m, lang }: { m: (typeof content)['en']['mockup']; lang: L
     <div id="contact" className="relative scroll-mt-24">
       <div className="pointer-events-none absolute bottom-6 left-6 hidden xl:block">
         <img
-          src="/images/avatars/05.png"
+          src="images/avatars/05.png"
           alt=""
           aria-hidden
           className="w-[150px] -rotate-6 drop-shadow-[4px_4px_0_rgba(92,4,4,0.45)]"
@@ -491,7 +491,7 @@ function ContactCard({ m, lang }: { m: (typeof content)['en']['mockup']; lang: L
       </div>
       <div className="pointer-events-none absolute right-10 top-10 hidden xl:block">
         <img
-          src="/images/avatars/06.png"
+          src="images/avatars/06.png"
           alt=""
           aria-hidden
           className="w-[130px] rotate-6 drop-shadow-[4px_4px_0_rgba(92,4,4,0.45)]"
