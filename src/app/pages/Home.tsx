@@ -1,5 +1,5 @@
 import { motion, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from 'motion/react'
-import { ArrowUpRight, FileText, Mail, MessageCircle } from 'lucide-react'
+import { ArrowUpRight, Mail, MessageCircle, Printer } from 'lucide-react'
 import { useRef, useState, type ReactNode } from 'react'
 
 import { content, site, software, type Lang } from '../../data/site'
@@ -9,42 +9,6 @@ import { cx } from '../lib/cx'
 import { EASE_OUT, INTRO_DELAY, SPRING_SOFT, SPRING_SNAPPY, shouldShowIntro, useReducedMotion } from '../lib/motion'
 
 const qrUrl = `https://quickchart.io/qr?text=${encodeURIComponent(site.workUrl)}&size=360&margin=1&dark=c60707`
-
-function downloadResumeText(lang: Lang) {
-  const t = content[lang]
-  const m = t.mockup
-  const lines = [
-    site.name,
-    m.role,
-    '',
-    `Email: ${site.email}`,
-    `Instagram: @${site.instagram}`,
-    `WhatsApp: +${site.whatsapp}`,
-    `Portfolio: ${site.workUrl}`,
-    '',
-    lang === 'id' ? 'Tentang' : 'About',
-    m.bioLead,
-    m.bio,
-    '',
-    lang === 'id' ? 'Skill' : 'Skills',
-    ...t.skills.map((s) => `- ${s.title}: ${s.desc}`),
-    '',
-    lang === 'id' ? 'Software' : 'Software',
-    software.map((s) => s.name).join(', '),
-    '',
-    lang === 'id' ? 'Peran' : 'Roles',
-    ...t.roles.map((r) => `- ${r}`),
-  ]
-  const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = `${site.name.replace(/\s+/g, '-')}-resume.txt`
-  document.body.appendChild(a)
-  a.click()
-  a.remove()
-  URL.revokeObjectURL(url)
-}
 
 const buttonMotion =
   'group inline-flex h-11 items-center gap-2 rounded-full border-[3px] border-ink px-5 text-[14px] font-extrabold shadow-[4px_4px_0_rgba(92,4,4,0.45)] transition-[background-color,box-shadow,translate] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[5px_6px_0_rgba(92,4,4,0.4)] active:translate-y-0'
@@ -556,10 +520,10 @@ function ContactCard({ m, lang }: { m: (typeof content)['en']['mockup']; lang: L
                 <Magnetic strength={0.18}>
                   <button
                     type="button"
-                    onClick={() => downloadResumeText(lang)}
+                    onClick={() => window.print()}
                     className={cx(buttonMotion, 'bg-paper text-ink hover:bg-white')}
                   >
-                    <FileText className="size-4" /> {lang === 'id' ? 'Unduh TXT' : 'Download TXT'}
+                    <Printer className="size-4" /> {lang === 'id' ? 'Unduh PDF' : 'Download PDF'}
                   </button>
                 </Magnetic>
               </div>
